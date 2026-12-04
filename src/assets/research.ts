@@ -145,8 +145,8 @@ export const featuredProjects: FeaturedProject[] = [
       "A fleet of 5–10 drones designed to fly autonomously, without collisions, to disinfect rooms with UV-C light, in three lamp variants: front, top and bottom. I build the drones' hardware, circuits and firmware.",
     gallery: [
       { type: "image", src: "/projects/uv-drone/uv-front.jpg", caption: "Variant 1: UV on the front", shot: "The front-mounted UV drone" },
-      { type: "image", src: "/projects/uv-drone/uv-bottom.jpg", caption: "Variant 2: UV on the bottom", shot: "The bottom-mounted UV drone" },
-      { type: "image", src: "/projects/uv-drone/uv-bottom-cad.png", caption: "3D design: bottom mount", shot: "Screenshot of the 3D design of the bottom attachments" },
+      { type: "image", src: "/projects/uv-drone/uv-top.jpg", caption: "Variant 2: UV on the top", shot: "The top-mounted UV drone" },
+      { type: "image", src: "/projects/uv-drone/uv-bottom.jpg", caption: "Variant 3: UV on the bottom", shot: "The bottom-mounted UV drone" },
     ],
     links: [],
   },
