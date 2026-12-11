@@ -182,11 +182,11 @@ export const honors = [
 export const skills = [
   {
     group: "Hardware",
-    items: ["Analog/mixed-signal design", "Multilayer PCB (Altium, KiCad)", "LTspice", "Board bring-up"],
+    items: ["Analog/mixed-signal design", "Multilayer PCB (Altium, KiCad)", "LTspice", "Board bring-up", "Oscilloscope-based debugging", "Hardware validation/test"],
   },
   {
     group: "Embedded",
-    items: ["C/C++", "STM32", "ESP32", "Teensy", "Raspberry Pi", "NVIDIA Jetson", "FreeRTOS"],
+    items: ["C/C++", "STM32", "ESP32", "Teensy", "Raspberry Pi", "NVIDIA Jetson", "FreeRTOS", "I2C", "SPI", "UART", "JTAG/SWD debugging (ST-Link/J-Link)"],
   },
   {
     group: "Robotics & Controls",
@@ -194,6 +194,6 @@ export const skills = [
   },
   {
     group: "Software & Tools",
-    items: ["Python", "MATLAB/Simulink", "Signal processing", "Computer vision", "Fusion 360", "Git"],
+    items: ["Python", "MATLAB/Simulink", "VHDL (coursework)", "Signal processing", "Computer vision", "Fusion 360", "Git"],
   },
 ];
