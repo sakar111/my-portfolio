@@ -117,7 +117,7 @@ export const Projects = [
     points: [
       "Built the flight computer (IMU, barometer, GPS, LiDAR) and GNC software for a VTOL vehicle; flight-tested takeoff to about 1.5 m.",
       "Implemented sensor-fusion pose estimation with an asynchronous EKF, cutting horizontal position noise by 96%.",
-      "Ran 250 Hz embedded attitude estimation; identified models via MOESP and designed an LQG controller with integral action.",
+      "Ran 250 Hz embedded attitude estimation. Designed an LQG controller with integral action from a first-principles model; separately identified yaw models via MOESP.",
       "Developed MPC trajectory tracking in CasADi/IPOPT (simulation only); multiple shooting made solves 20× faster.",
     ],
     // Loops the whole YouTube video (add start/end in seconds to loop just a section).
