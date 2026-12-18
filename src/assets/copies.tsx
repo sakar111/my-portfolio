@@ -110,15 +110,15 @@ export const jobExperience = [
 export const Projects = [
   {
     id: "vtol",
-    title: "Reusable Autonomous VTOL Vehicle",
-    organization: "Undergraduate Thesis, Pulchowk Campus",
+    title: "Thrust-Vectored VTOL Vehicle",
+    organization: "B.E. Thesis, Pulchowk Campus",
     date: "2023",
     place: "",
     points: [
-      "Built a VTOL vehicle with a custom flight computer (IMU, barometer, GPS, LiDAR) and GNC software; demonstrated autonomous takeoff and landing.",
-      "Implemented sensor-fusion pose estimation with an asynchronous EKF, cutting GPS horizontal noise by 96% for sub-meter position accuracy.",
+      "Built the flight computer (IMU, barometer, GPS, LiDAR) and GNC software for a VTOL vehicle; flight-tested takeoff to about 1.5 m.",
+      "Implemented sensor-fusion pose estimation with an asynchronous EKF, cutting horizontal position noise by 96%.",
       "Ran 250 Hz embedded attitude estimation; identified models via MOESP and designed an LQG controller with integral action.",
-      "Developed MPC trajectory tracking in CasADi/IPOPT; multiple shooting made solves 20× faster.",
+      "Developed MPC trajectory tracking in CasADi/IPOPT (simulation only); multiple shooting made solves 20× faster.",
     ],
     // Loops the whole YouTube video (add start/end in seconds to loop just a section).
     clip: { videoId: "sy4MgeHsBhg" },
