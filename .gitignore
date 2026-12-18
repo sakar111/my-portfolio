@@ -25,3 +25,6 @@ dist-ssr
 
 # Full-size originals (phone photos/videos) — never deploy
 media-originals/
+
+# Separate repo, cloned here for convenience
+/Reusable-Autonomous-VTOL-Vehicle/
