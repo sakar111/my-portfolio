@@ -142,7 +142,7 @@ export const Projects = [
     points: [
       "Designed a low-cost (sub-$80) 12-DOF quadruped robot with custom mechanical and embedded system architecture.",
       "Developed Python GUI tools for kinematics, calibration, stabilization, and real-time control.",
-      "Developed crawl and trot gaits validated in physics-based simulation and on real hardware.",
+      "Developed crawl and trot gaits on real hardware.",
       "Implemented IMU-based stabilization and calibration pipelines for robust locomotion under disturbances.",
       "Led iterative mechanical and control design through multiple hardware revisions and open-sourced the complete platform.",
     ],
