@@ -128,12 +128,12 @@ export const featuredProjects: FeaturedProject[] = [
     art: "drone",
     compact: true,
     // Short silent flight clip. Use .mp4, not .gif (≈10× smaller, sharper):
-    // ffmpeg -i flight.mov -an -t 15 -vf scale=1280:-2 -c:v libx264 -crf 28 -movflags +faststart first-flight.mp4
+    // ffmpeg -i in.mov -an -vf "crop=iw:iw/2,scale=1080:540,fps=30" -c:v libx264 -preset slower -crf 28 -movflags +faststart two-drone-flight.mp4
     hero: {
       type: "video",
-      src: "/projects/uv-drone/first-flight.mp4",
-      caption: "First flight",
-      shot: "10–15 s silent clip of the first flight",
+      src: "/projects/uv-drone/two-drone-flight.mp4",
+      caption: "Two drones in flight",
+      shot: "10–15 s silent clip of the drones flying",
     },
     stats: [
       "5–10 drone fleet",
